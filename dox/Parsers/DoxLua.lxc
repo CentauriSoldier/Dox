@@ -7,9 +7,9 @@ namespace Dox {
         private static createMimeTypes(sTitle) {
             type.assert.string(sTitle, "%S+", "Dox Parser title name must not be blank.");
             return {
-                Dox.DoxMime("lua", require("dox.Parsers.LuaPreprocessor")()),
-                Dox.DoxMime("lxc", require("dox.Parsers.LuaPreprocessor")()),
-                Dox.DoxMime("lxe", require("dox.Parsers.LuaPreprocessor")()),
+                Dox.DoxMime("lua", require("Dox.Parsers.LuaPreprocessor")()),
+                Dox.DoxMime("lxc", require("Dox.Parsers.LuaPreprocessor")()),
+                Dox.DoxMime("lxe", require("Dox.Parsers.LuaPreprocessor")()),
             };
         }
 

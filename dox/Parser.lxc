@@ -273,7 +273,7 @@ namespace Dox {
             end
 
             --import all built-in BlockTags
-            for _, oBlockTag in ipairs(require("dox.Statics.BuiltInBlockTags")) do
+            for _, oBlockTag in ipairs(require("Dox.Statics.BuiltInBlockTags")) do
                 local oClonedBlockTag = clone(oBlockTag);
                 table.insert(pri.blockTags, oClonedBlockTag);
 

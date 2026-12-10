@@ -5,14 +5,14 @@
 !]]
 namespace Dox {
     class DoxBuilderHTML : Dox.DoxBuilder requires(Dox.DoxSyntax, Dox.PRISM, Dox.THEME, Dox.SYNTAX) {
-        private static const _pRequirePath = "dox.Builders.HTML.Data";
+        private static const _pRequirePath = "Dox.Builders.HTML.Data";
         private static const _sPrismStable = "1.30.0";
         private static const _sDefaultFilename = "index";
-        private static _sCSS = DoxBuilderHTML.LoadDoxAsset("dox.Builders.HTML.Data.CSS");
-        private static _sHTML = DoxBuilderHTML.LoadDoxAsset("dox.Builders.HTML.Data.HTML");
-        private static _sJS = DoxBuilderHTML.LoadDoxAsset("dox.Builders.HTML.Data.JS");
-        private static _tThemes = DoxBuilderHTML.LoadDoxAsset("dox.Builders.HTML.Themes");
-        private static _tPrismLanguages = require("dox.Builders.HTML.Data.PrismLanguages");
+        private static _sCSS = DoxBuilderHTML.LoadDoxAsset("Dox.Builders.HTML.Data.CSS");
+        private static _sHTML = DoxBuilderHTML.LoadDoxAsset("Dox.Builders.HTML.Data.HTML");
+        private static _sJS = DoxBuilderHTML.LoadDoxAsset("Dox.Builders.HTML.Data.JS");
+        private static _tThemes = DoxBuilderHTML.LoadDoxAsset("Dox.Builders.HTML.Themes");
+        private static _tPrismLanguages = require("Dox.Builders.HTML.Data.PrismLanguages");
 
         -- Resolve fallback paths from this compiled method's source location.
         private static LoadDoxAsset(sModule) {

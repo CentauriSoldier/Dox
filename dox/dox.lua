@@ -19,7 +19,7 @@ local type                  = type;
 
 
 local _nExampleInsertPoint  = 6; --where in the _tBuiltInBlockTags table to put the Example BlockTag
-local _pStaticsRequirePath  = "dox.Statics";
+local _pStaticsRequirePath  = "Dox.Statics";
 local _eSyntax              = require(_pStaticsRequirePath..".DoxSyntaxEnum");
 local _tBuiltInBlockTags    = require(_pStaticsRequirePath..".BuiltInBlockTags");
 

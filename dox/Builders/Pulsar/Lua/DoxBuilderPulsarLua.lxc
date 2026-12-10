@@ -5,8 +5,8 @@
 !]]
 namespace Dox {
     final class DoxBuilderPulsarLua : Dox.DoxBuilder {
-        private static _tJSON = require("dox.Builders.Pulsar.Lua.JSON");
-        private static _tPackage = require("dox.Builders.Pulsar.Lua.PulsarPackage");
+        private static _tJSON = require("Dox.Builders.Pulsar.Lua.JSON");
+        private static _tPackage = require("Dox.Builders.Pulsar.Lua.PulsarPackage");
 
         --[[!
         @fqxn Dox.DoxBuilderPulsarLua.Functions.definition

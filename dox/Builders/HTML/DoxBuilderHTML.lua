@@ -18,7 +18,7 @@ local type          = type;
 
 
 --load in the builder's required files
-local _pRequirePath        = "dox.Builders.HTML.Data";
+local _pRequirePath        = "Dox.Builders.HTML.Data";
 
 --[[!
 @fqxn Dox.Builders.DoxBuilderHTML.Functions.LoadDoxAsset
@@ -103,7 +103,7 @@ local _sCSS  = LoadDoxAsset(_pRequirePath .. ".CSS");
 local _sHTML = LoadDoxAsset(_pRequirePath .. ".HTML");
 local _sJS   = LoadDoxAsset(_pRequirePath .. ".JS");
 
-local _tThemes          = LoadDoxAsset("dox.Builders.HTML.Themes");
+local _tThemes          = LoadDoxAsset("Dox.Builders.HTML.Themes");
 local _tPrismLanguages  = require(_pRequirePath..".PrismLanguages");
 local _sPrismStable     = "1.30.0";
 local _sDefaultFilename = "index";

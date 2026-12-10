@@ -8,7 +8,7 @@ namespace Dox {
             type.assert.string(sTitle, "%S+", "Dox documentation title name must not be blank.");
             return {
                 Dox.DoxMime("lua"),
-                Dox.DoxMime("autoplay", require("dox.Parsers.AutoPlayPreprocessor")()),
+                Dox.DoxMime("autoplay", require("Dox.Parsers.AutoPlayPreprocessor")()),
             };
         }
 

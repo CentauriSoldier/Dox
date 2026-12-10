@@ -10,7 +10,7 @@ local table      = table;
 local type       = type;
 
 
-local _pModules = "dox.Builders.Pulsar.Lua";
+local _pModules = "Dox.Builders.Pulsar.Lua";
 local _tJSON    = require(_pModules..".JSON");
 local _tPackage = require(_pModules..".PulsarPackage");
 

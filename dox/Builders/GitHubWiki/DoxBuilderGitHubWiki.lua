@@ -11,7 +11,7 @@ local table      = table;
 local tonumber   = tonumber;
 
 
-local Markdown = require("dox.Builders.GitHubWiki.Markdown");
+local Markdown = require("Dox.Builders.GitHubWiki.Markdown");
 local PageName;
 local ResolveLink;
 local FormatEntry;

@@ -5,7 +5,7 @@
 !]]
 namespace Dox {
     final class DoxBuilderGitHubWiki : Dox.DoxBuilder requires(Dox.DoxSyntax) {
-        private static _Markdown = require("dox.Builders.GitHubWiki.Markdown");
+        private static _Markdown = require("Dox.Builders.GitHubWiki.Markdown");
 
         --[[!
         @fqxn Dox.DoxBuilderGitHubWiki.Functions.PageName
